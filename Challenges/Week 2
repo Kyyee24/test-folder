@@ -27,5 +27,3 @@ while True:
     if order_more == "no":
         print(f"Thank you {user_name}. You have ordered {total_pizzas} pizzas. Your order will be ready in 20 minutes!")
         break
-
-
